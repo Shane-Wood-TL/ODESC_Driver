@@ -18,6 +18,7 @@
 #include "../can_manager/can_manager.h"
 #include "../can_manager/can_driver.h"
 #include "odesc_config.h"
+#include "../../setup/common_macros.h"
 #define bytes_in_float 4 ///< the number of bytes in a float
 
 /**
